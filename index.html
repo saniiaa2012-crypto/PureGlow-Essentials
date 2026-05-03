@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PureGlow Essentials | Reveal Your Natural Glow</title>
+    <meta name="description" content="PureGlow Essentials - Premium, chemical-free skincare for radiant, healthy skin. Natural ingredients, dermatologist tested.">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Loading Animation -->
+    <div id="loader">
+        <div class="loader-content">
+            <div class="loader-logo luxury-font">PureGlow</div>
+            <p>Embrace your natural beauty...</p>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <a href="index.html" class="logo luxury-font">PureGlow<span>.</span></a>
+                <ul class="nav-links">
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+                <div class="nav-actions">
+                    <div class="cart-icon" id="cart-btn">
+                        <i class="fa-solid fa-bag-shopping"></i>
+                        <span class="cart-count">0</span>
+                    </div>
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content fade-in">
+                <span class="hero-tagline">100% Organic & Pure</span>
+                <h1 class="luxury-font">Reveal Your<br>Natural Glow</h1>
+                <p>Experience the luxury of clean beauty with our curated collection of botanical-infused skincare. Handcrafted for your unique skin needs.</p>
+                <div class="hero-btns">
+                    <a href="products.html" class="btn">Shop Now</a>
+                    <a href="about.html" class="btn btn-accent" style="margin-left: 1rem; background: transparent; color: var(--accent);">Learn More</a>
+                </div>
+            </div>
+        </div>
+        <img src="hero_model.png" alt="Glowing skin model" class="hero-img">
+    </section>
+
+    <!-- Benefits Section -->
+    <section class="section benefits">
+        <div class="container">
+            <div class="section-title fade-in">
+                <h2>Why Choose PureGlow?</h2>
+                <p>We combine nature's finest ingredients with modern science to deliver real results without compromise.</p>
+            </div>
+            <div class="benefits-grid">
+                <div class="benefit-card fade-in">
+                    <div class="benefit-icon"><i class="fa-solid fa-leaf"></i></div>
+                    <h3 class="luxury-font">100% Natural</h3>
+                    <p>No synthetic fragrances, parabens, or harsh chemicals. Just pure botanical goodness.</p>
+                </div>
+                <div class="benefit-card fade-in">
+                    <div class="benefit-icon"><i class="fa-solid fa-flask"></i></div>
+                    <h3 class="luxury-font">Dermatologist Tested</h3>
+                    <p>Clinically proven formulas that are gentle on your skin and effective in results.</p>
+                </div>
+                <div class="benefit-card fade-in">
+                    <div class="benefit-icon"><i class="fa-solid fa-heart-pulse"></i></div>
+                    <h3 class="luxury-font">Chemical-Free</h3>
+                    <p>Sustainable, cruelty-free, and ethically sourced ingredients for mindful beauty.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section class="section">
+        <div class="container">
+            <div class="section-title fade-in">
+                <h2>Featured Products</h2>
+                <p>Our best-selling essentials for a complete radiant routine.</p>
+            </div>
+            <div class="product-grid">
+                <!-- Product 1 -->
+                <div class="product-card fade-in">
+                    <img src="product_facewash.png" alt="Gentle Face Wash" class="product-image">
+                    <div class="product-info">
+                        <span class="product-category">Cleanser</span>
+                        <h3 class="product-name luxury-font">Green Tea Face Wash</h3>
+                        <div class="product-rating">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="product-price">$24.00</p>
+                        <button class="btn add-to-cart" data-name="Green Tea Face Wash" data-price="24.00">Add to Cart</button>
+                    </div>
+                </div>
+                <!-- Product 2 -->
+                <div class="product-card fade-in">
+                    <img src="product_serum.png" alt="Glow Serum" class="product-image">
+                    <div class="product-info">
+                        <span class="product-category">Serum</span>
+                        <h3 class="product-name luxury-font">Vitamin C Glow Serum</h3>
+                        <div class="product-rating">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="product-price">$38.00</p>
+                        <button class="btn add-to-cart" data-name="Vitamin C Glow Serum" data-price="38.00">Add to Cart</button>
+                    </div>
+                </div>
+                <!-- Product 3 -->
+                <div class="product-card fade-in">
+                    <img src="products_flatlay.png" alt="Moisturizer" class="product-image">
+                    <div class="product-info">
+                        <span class="product-category">Moisturizer</span>
+                        <h3 class="product-name luxury-font">Rose Hip Moisturizer</h3>
+                        <div class="product-rating">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i>
+                        </div>
+                        <p class="product-price">$32.00</p>
+                        <button class="btn add-to-cart" data-name="Rose Hip Moisturizer" data-price="32.00">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+            <div style="text-align: center; margin-top: 4rem;">
+                <a href="products.html" class="btn btn-accent" style="background: transparent; color: var(--accent);">View All Products</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="section testimonials">
+        <div class="container">
+            <div class="section-title fade-in">
+                <h2>Our Glow Community</h2>
+                <p>See what our customers have to say about their journey with PureGlow.</p>
+            </div>
+            <div class="testimonial-slider fade-in">
+                <div class="testimonial-item active">
+                    <p class="testimonial-text">"I've struggled with dull skin for years. After just two weeks of using the Glow Serum, my face feels alive and radiant again. Truly life-changing!"</p>
+                    <p class="testimonial-author luxury-font">- Sarah J., California</p>
+                </div>
+                <div class="testimonial-item">
+                    <p class="testimonial-text">"The only skincare brand I trust. Knowing that everything is natural and chemical-free gives me such peace of mind. And it actually works!"</p>
+                    <p class="testimonial-author luxury-font">- Michael R., New York</p>
+                </div>
+                <div class="testimonial-item">
+                    <p class="testimonial-text">"PureGlow products feel so luxurious on the skin. The moisturizer is incredibly hydrating without being greasy. Highly recommend!"</p>
+                    <p class="testimonial-author luxury-font">- Emma L., London</p>
+                </div>
+                <div style="margin-top: 2rem;">
+                    <i class="fa-solid fa-circle-chevron-left" id="prev-test" style="cursor: pointer; font-size: 1.5rem; margin: 0 1rem; color: var(--primary);"></i>
+                    <i class="fa-solid fa-circle-chevron-right" id="next-test" style="cursor: pointer; font-size: 1.5rem; margin: 0 1rem; color: var(--primary);"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <a href="#" class="footer-logo luxury-font">PureGlow<span>.</span></a>
+                    <p>Your journey to healthy, radiant skin begins here. Minimalist, premium, and ethical skincare for the modern individual.</p>
+                    <div style="margin-top: 1.5rem; font-size: 1.2rem; display: flex; gap: 1rem;">
+                        <i class="fa-brands fa-instagram"></i>
+                        <i class="fa-brands fa-facebook"></i>
+                        <i class="fa-brands fa-pinterest"></i>
+                        <i class="fa-brands fa-tiktok"></i>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Shop</h4>
+                    <ul class="footer-links">
+                        <li><a href="products.html">Face Wash</a></li>
+                        <li><a href="products.html">Serums</a></li>
+                        <li><a href="products.html">Moisturizers</a></li>
+                        <li><a href="products.html">Sunscreens</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Information</h4>
+                    <ul class="footer-links">
+                        <li><a href="about.html">Our Story</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="#">Shipping Policy</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Join the Glow</h4>
+                    <p>Subscribe for skincare tips and exclusive offers.</p>
+                    <form class="newsletter-form" style="margin-top: 1rem;">
+                        <input type="email" placeholder="Your email address">
+                        <button type="submit" class="btn" style="padding: 0.5rem 1rem; border-radius: 5px;">Join</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 PureGlow Essentials. All rights reserved. | Made with <i class="fa-solid fa-heart" style="color: var(--primary);"></i> for your skin.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top -->
+    <div class="back-to-top" id="back-to-top">
+        <i class="fa-solid fa-arrow-up"></i>
+    </div>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>

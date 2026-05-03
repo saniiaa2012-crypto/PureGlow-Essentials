@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products | PureGlow Essentials</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Loading Animation -->
+    <div id="loader">
+        <div class="loader-content">
+            <div class="loader-logo luxury-font">PureGlow</div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="scrolled">
+        <div class="container">
+            <div class="nav-content">
+                <a href="index.html" class="logo luxury-font">PureGlow<span>.</span></a>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="products.html" class="active">Products</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+                <div class="nav-actions">
+                    <div class="cart-icon" id="cart-btn">
+                        <i class="fa-solid fa-bag-shopping"></i>
+                        <span class="cart-count">0</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="section" style="padding-top: 10rem; background: var(--secondary); text-align: center;">
+        <div class="container">
+            <h1 class="luxury-font" style="font-size: 3.5rem;">Our Collection</h1>
+            <p style="margin-top: 1rem; color: var(--text-muted);">Discover the perfect match for your skin type.</p>
+        </div>
+    </header>
+
+    <!-- Products Page Content -->
+    <section class="section">
+        <div class="container">
+            <!-- Filter Options -->
+            <div class="filter-container">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="cleanser">Face Wash</button>
+                <button class="filter-btn" data-filter="serum">Serums</button>
+                <button class="filter-btn" data-filter="moisturizer">Moisturizers</button>
+                <button class="filter-btn" data-filter="sunscreen">Sunscreens</button>
+            </div>
+
+            <div class="product-grid" id="main-product-grid">
+                <!-- Cleansers -->
+                <div class="product-card fade-in" data-category="cleanser">
+                    <img src="product_facewash.png" alt="Face Wash" class="product-image">
+                    <div class="product-info">
+                        <span class="product-category">Face Wash</span>
+                        <h3 class="product-name luxury-font">Green Tea Cleanser</h3>
+                        <div class="product-rating">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="product-price">$24.00</p>
+                        <button class="btn add-to-cart" data-name="Green Tea Cleanser" data-price="24.00">Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- Serums -->
+                <div class="product-card fade-in" data-category="serum">
+                    <img src="product_serum.png" alt="Serum" class="product-image">
+                    <div class="product-info">
+                        <span class="product-category">Serum</span>
+                        <h3 class="product-name luxury-font">Vitamin C Glow Serum</h3>
+                        <div class="product-rating">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="product-price">$38.00</p>
+                        <button class="btn add-to-cart" data-name="Vitamin C Glow Serum" data-price="38.00">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card fade-in" data-category="serum">
+                    <img src="hero_model.png" alt="Oil Serum" class="product-image">
+                    <div class="product-info">
+                        <span class="product-category">Serum</span>
+                        <h3 class="product-name luxury-font">Bakuchiol Night Oil</h3>
+                        <div class="product-rating">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="product-price">$42.00</p>
+                        <button class="btn add-to-cart" data-name="Bakuchiol Night Oil" data-price="42.00">Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- Moisturizers -->
+                <div class="product-card fade-in" data-category="moisturizer">
+                    <img src="products_flatlay.png" alt="Moisturizer" class="product-image">
+                    <div class="product-info">
+                        <span class="product-category">Moisturizer</span>
+                        <h3 class="product-name luxury-font">Rose Hip Moisturizer</h3>
+                        <div class="product-rating">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i>
+                        </div>
+                        <p class="product-price">$32.00</p>
+                        <button class="btn add-to-cart" data-name="Rose Hip Moisturizer" data-price="32.00">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card fade-in" data-category="moisturizer">
+                    <img src="ingredients_flatlay.png" alt="Cream" class="product-image">
+                    <div class="product-info">
+                        <span class="product-category">Moisturizer</span>
+                        <h3 class="product-name luxury-font">Aloe Soothing Gel</h3>
+                        <div class="product-rating">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="product-price">$18.00</p>
+                        <button class="btn add-to-cart" data-name="Aloe Soothing Gel" data-price="18.00">Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- Sunscreens -->
+                <div class="product-card fade-in" data-category="sunscreen">
+                    <div class="product-image" style="background: linear-gradient(135deg, #f5f5dc, #d4af37); display: flex; align-items: center; justify-content: center; color: white; font-size: 3rem;">
+                        <i class="fa-solid fa-sun"></i>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Sunscreen</span>
+                        <h3 class="product-name luxury-font">Mineral Shield SPF 50</h3>
+                        <div class="product-rating">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="product-price">$28.00</p>
+                        <button class="btn add-to-cart" data-name="Mineral Shield SPF 50" data-price="28.00">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer (Same as index.html) -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <a href="#" class="footer-logo luxury-font">PureGlow<span>.</span></a>
+                    <p>Your journey to healthy, radiant skin begins here. Minimalist, premium, and ethical skincare for the modern individual.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Shop</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Face Wash</a></li>
+                        <li><a href="#">Serums</a></li>
+                        <li><a href="#">Moisturizers</a></li>
+                        <li><a href="#">Sunscreens</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Information</h4>
+                    <ul class="footer-links">
+                        <li><a href="about.html">Our Story</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="#">Shipping Policy</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Join the Glow</h4>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Your email address">
+                        <button type="submit" class="btn" style="padding: 0.5rem 1rem; border-radius: 5px;">Join</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 PureGlow Essentials. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
